@@ -1,0 +1,6 @@
+credentials.json
+emailConfig.json
+token.json
+node_modules/
+data/
+.wwebjs_auth/

@@ -1,0 +1,22 @@
+{
+  "name": "timeless-bot",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.1",
+    "express": "^4.19.2",
+    "googleapis": "^164.1.0",
+    "nodemailer": "^7.0.10",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.1"
+  },
+  "description": "Timeless Tours WhatsApp Auto-Reply Bot with persistent auth and multilingual support."
+}
